@@ -7,6 +7,7 @@ When anguish gives the knife
 One more twist
 
 And blood is thinned by tears
+
 <br></br>
 
 Cry out the injustice
@@ -18,6 +19,7 @@ In a world harsh with strife
 Leaving us bereft
 
 Deeds paling through the years
+
 <br></br>
 
 And I will meet your eye
@@ -29,6 +31,7 @@ As I fold death inside life
 And face you down
 
 With a host of mortal fears
+
 <br></br>
 
 And I will say then
