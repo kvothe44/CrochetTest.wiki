@@ -8,6 +8,7 @@ One more twist
 
 And blood is thinned by tears
 <br></br>
+
 Cry out the injustice
 
 Not every tale is a gift
@@ -18,6 +19,7 @@ Leaving us bereft
 
 Deeds paling through the years
 <br></br>
+
 And I will meet your eye
 
 Neither flinching nor shy
@@ -28,6 +30,7 @@ And face you down
 
 With a host of mortal fears
 <br></br>
+
 And I will say then
 
 Every tale is a gift
